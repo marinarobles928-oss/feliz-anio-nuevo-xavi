@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Un deseo para Xavi ✨</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="fireworks" aria-hidden="true"></div>
+  <main class="game">
+    <p class="eyebrow">✦ UNA PEQUEÑA AVENTURA ✦</p>
+    <h1>¡Feliz Año Nuevo, Xavi! 🎆</h1>
+    <p class="intro">Preparé algo pequeñito, pero con mucho cariño para ti...</p>
+
+    <section class="characters" aria-label="Nuestros personajes chibi">
+      <figure>
+        <img src="{{ url_for('static', filename='img/xavi_chibi.png') }}" alt="Chibi de Xavi">
+        <figcaption>Xavi</figcaption>
+      </figure>
+      <span class="heart">♡</span>
+      <figure>
+        <img src="{{ url_for('static', filename='img/johanna_chibi.png') }}" alt="Chibi de Johanna">
+        <figcaption>Johanna</figcaption>
+      </figure>
+    </section>
+
+    <section class="mission">
+      <p id="prompt">🎮 Misión: elige una estrella para descubrir tus deseos.</p>
+      <div class="stars" id="stars">
+        <button class="star" aria-label="Estrella uno">⭐</button>
+        <button class="star" aria-label="Estrella dos">✨</button>
+        <button class="star" aria-label="Estrella tres">🌟</button>
+      </div>
+
+      <article id="message-card" class="message-card hidden" aria-live="polite">
+        <div class="tiny-label">✦ UN MENSAJITO PARA TI ✦</div>
+        <p id="message-text"></p>
+        <button id="next-message" class="action">Leer otro mensajito 💌</button>
+      </article>
+
+      <article id="final-letter" class="letter hidden" aria-live="polite">
+        <div class="envelope">💌</div>
+        <h2>Un deseo para tu nuevo año</h2>
+        <p>Xavi, antes de comenzar este nuevo año, quiero desearte que la vida te regale muchísimas razones para sonreír. Gracias por formar parte de mis momentos. Espero que este año esté lleno de cosas bonitas para ti. ¡Feliz Año Nuevo! 💗</p>
+        <p class="signature">Con cariño, Johanna ✨</p>
+      </article>
+      <button id="restart" class="restart hidden">Volver a jugar ↻</button>
+    </section>
+    <footer>Hecho con cariño, latidos y un poquito de magia ✨</footer>
+  </main>
+  <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+PROYECTO ESPECIAL DE AÑO NUEVO PARA XAVI
+
+PARA ABRIRLO:
+1. Descomprime el ZIP.
+2. Abre en Visual Studio Code la carpeta interior "feliz_anio_nuevo_xavi_especial".
+3. Abre Terminal > Nuevo terminal.
+4. Ejecuta: python -m pip install flask
+5. Ejecuta: python app.py
+6. Abre en Chrome: http://127.0.0.1:5000
+
+IMPORTANTE:
+- No cierres la terminal mientras uses el juego.
+- El enlace 127.0.0.1 solo funciona en tu computadora. Para compartirlo con Xavi
+  desde su celular, hay que publicar el proyecto en un hosting web.
+- Puedes editar los mensajes en static/js/game.js y la carta final en
+  templates/index.html.
